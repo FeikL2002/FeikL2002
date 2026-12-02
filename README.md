@@ -28,7 +28,7 @@ This is my project portfolio. Choose a project below to see what it is for, how 
 
 My training records cover investigating security alerts, computer networks, and introductory Python programming. They also include Linux, an operating system commonly used on servers. The detailed page explains the completed courses, learning badges, and individual course topics in plain language.
 
-[View my training and learning achievements](https://github.com/FeikL2002/HockingCollege/blob/main/Credentials/README.md)
+[View my training and learning achievements](https://github.com/FeikL2002/HockingCollege/tree/main/Credentials)
 
 ## What I work with
 
