@@ -1,10 +1,12 @@
 # Lewis Joseph Feik
 
-**Practical software · Business websites · Cybersecurity learning**
+**Software development · Business websites · Cybersecurity & networks**
 
-I build tools that make computer tasks easier and create business websites through [AmericanSites.us](https://americansites.us/). I am also a Cybersecurity & Network Systems student at Hocking College, studying how computers communicate and how to protect them.
+I develop software tools and application prototypes, and I build business websites through [AmericanSites.us](https://americansites.us/). My work includes Mac automation, AI and voice integrations, network tools, business applications, and camera experiments. I am a Cybersecurity & Network Systems student at Hocking College.
 
-This is my project portfolio. Choose a project below to see what it is for, how it works, and how to try it. Each project guide explains its current status and setup requirements.
+This portfolio connects each area of work to its projects, source files, and documentation. The project guides explain what works, how to try it, and what still needs setup.
+
+[Browse the complete project directory](https://github.com/FeikL2002/FeikL2002/tree/master/Projects)
 
 ## Featured projects
 
@@ -13,9 +15,9 @@ This is my project portfolio. Choose a project below to see what it is for, how 
 | **Jarvis** | An assistant dashboard that runs on a Mac, with optional companion apps and connections to other services. | [See the project and setup guide](https://github.com/FeikL2002/jarvis) |
 | **GHOSTWIRE** | A browser dashboard for viewing network information collected on a Mac. Sample data is clearly labeled. | [See the dashboard and its limits](https://github.com/FeikL2002/ghostwire) |
 | **Jarvis Wi-Fi Discovery** | A Mac tool for viewing nearby Wi-Fi networks and connection diagnostics. | [See how Wi-Fi discovery works](https://github.com/FeikL2002/jarvis-wifi-agent) |
-| **Software Lab** | A collection of smaller apps and experiments for quoting, organizing work, camera effects, and simulations. | [Browse the applications](https://github.com/FeikL2002/software-lab) |
+| **Software Lab** | Application prototypes for business workflows, marketplaces, media, community tools, and simulations. | [Browse the applications](https://github.com/FeikL2002/software-lab) |
 
-## Websites, coursework, and earlier projects
+## Project collections
 
 | Collection | What you will find |
 |---|---|
@@ -30,17 +32,21 @@ My training records cover investigating security alerts, computer networks, and 
 
 [View my training and learning achievements](https://github.com/FeikL2002/HockingCollege/tree/main/Credentials)
 
-## What I work with
+## Capabilities and supporting work
 
-- **Mac tools and automation:** small applications that bring useful local information and routine tasks into one place.
-- **Computer networks and systems:** Linux administration, network connections, nearby Wi-Fi discovery, and interpreting computer activity.
-- **Websites and applications:** business websites, interactive interfaces, and tools for organizing work.
-- **Security learning:** controlled practice environments, careful evidence collection, access controls, and clear explanations of findings.
+| Area | What my work covers | Examples |
+|---|---|---|
+| **Business websites** | Website layouts, service pages, business information, and design concepts. | [AmericanSites](https://github.com/FeikL2002/AmericanSites.us) |
+| **Applications and business workflows** | Prototypes for quotes, job costs, subscriptions, payment dashboards, property and furniture listings, and community pages. | [Software Lab](https://github.com/FeikL2002/software-lab) |
+| **Mac automation, AI, and voice** | Local dashboards, planning tools, reminders, service connections, and optional AI and speech integrations. | [Jarvis](https://github.com/FeikL2002/jarvis) and [earlier experiments](https://github.com/FeikL2002/Engineered-Solutions-self-made-) |
+| **Networks and computer systems** | Network-information dashboards, nearby Wi-Fi discovery, connection-management scripts, and Linux coursework. | [GHOSTWIRE](https://github.com/FeikL2002/ghostwire), [Wi-Fi Discovery](https://github.com/FeikL2002/jarvis-wifi-agent), and [coursework](https://github.com/FeikL2002/HockingCollege) |
+| **Cameras, image analysis, and media** | Camera effects, image-analysis experiments, pose previews, local camera previews, and livestream interfaces. | [Software Lab](https://github.com/FeikL2002/software-lab), [VisionCore experiments](https://github.com/FeikL2002/Engineered-Solutions-self-made-), and [330 LAB](https://github.com/FeikL2002/AmericanSites.us) |
+| **Security analysis, programming, and documentation** | Controlled security labs, Python exercises, evidence handling, investigation notes, and step-by-step teaching guides. | [Security labs](https://github.com/FeikL2002/Web-App-Penetration-Testing) and [college portfolio](https://github.com/FeikL2002/HockingCollege) |
 
 <details>
 <summary>Programming tools and technologies</summary>
 
-Python, JavaScript, TypeScript, Node.js, React, HTML, CSS, Linux, and macOS integrations. Requirements vary by project.
+Python, JavaScript, TypeScript, Node.js, React, HTML, CSS, Linux, and macOS integrations. My workflow includes AI-assisted development and experimentation. Requirements vary by project.
 
 </details>
 
