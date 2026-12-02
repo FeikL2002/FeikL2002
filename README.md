@@ -24,6 +24,10 @@ My projects connect a few interests: useful desktop automation, understandable n
 | [Web application security labs](https://github.com/FeikL2002/Web-App-Penetration-Testing) | DVWA training write-ups and supporting evidence covering stored XSS and insecure file uploads. |
 | [Hocking College portfolio](https://github.com/FeikL2002/HockingCollege) | Networking, Linux, programming, security study notes, and analyst documentation organized by subject. |
 
+## Training and learning achievements
+
+Completed Splunk training through Cisco Networking Academy, with learning badges from TryHackMe and LabEx. [Browse my completed courses and learning achievements](https://github.com/FeikL2002/HockingCollege/blob/main/Credentials/README.md).
+
 ## What I work on
 
 - **Desktop tools:** Node.js, Python, browser interfaces, and macOS integrations that make local information easier to use.
