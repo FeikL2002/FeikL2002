@@ -1,10 +1,12 @@
 # Lewis Joseph Feik
 
-**Software development · Business websites · Cybersecurity & networks**
+**Web development · JavaScript & Python · macOS automation · Cybersecurity & networks**
 
-I develop software tools and application prototypes, and I build business websites through [AmericanSites.us](https://americansites.us/). My work includes Mac automation, AI and voice integrations, network tools, business applications, and camera experiments. I am a Cybersecurity & Network Systems student at Hocking College.
+I am the owner and web developer behind [AmericanSites.us](https://americansites.us/), based in **New Philadelphia, Ohio**. I build responsive business websites with HTML, CSS, and JavaScript, manage content updates, and troubleshoot website, hosting, and domain issues.
 
-This portfolio connects each area of work to its projects, source files, and documentation. The project guides explain what works, how to try it, and what still needs setup.
+My software portfolio includes Python and Node.js projects for Mac automation, nearby Wi-Fi discovery, network information, business workflows, camera tools, and application prototypes. I use AI-assisted development and document setup requirements, checked behavior, and current limits.
+
+I am completing an Associate of Applied Science in Cybersecurity & Network Systems at Hocking College, expected December 2026. My background also includes restaurant customer service, carpentry, and production work, with experience in customer communication, prioritization, and teamwork.
 
 [Browse the complete project directory](https://github.com/FeikL2002/FeikL2002/tree/master/Projects)
 
